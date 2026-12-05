@@ -1,0 +1,7 @@
+2026-001 | Jimmy Neutron | IV-BSIT-A | 90.50
+2026-002 | Maria Hoo | IV-BSIT-A | 92.00
+2026-003 | Pedro Reyes | IV-BSIT-A | 88.00
+2026-004 | John Smith | IV-BSIT-A | 88.50
+2026-005 | Mark Garcia | IV-BSIT-A | 95.00
+2026-006 | Louie Caracas | IV-BSIT-A | 87.00
+2026-007 | John Caracas | IV-BSIT-A | 92.00
