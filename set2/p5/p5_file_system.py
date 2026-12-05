@@ -1,5 +1,5 @@
 # Name: John Louie C. Caasi
-# Section: IV-BSIT-As
+# Section: IV-BSIT-A
 # Activity: P5 - Student Information File System
 # Date: November 22, 2026
 
